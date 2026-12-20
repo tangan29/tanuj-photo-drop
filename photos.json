@@ -1,0 +1,67 @@
+[
+  {
+    "id": "gh-halftone-skyline",
+    "title": "Halftone Skyline",
+    "caption": "Coral + poster yellow street proof",
+    "storagePath": "photos/halftone-skyline.webp",
+    "imageUrl": "https://raw.githubusercontent.com/tangan29/tanuj-photo-drop/main/photos/halftone-skyline.webp",
+    "fileName": "halftone-skyline.webp",
+    "fileSize": 410886,
+    "pinType": "pushpin",
+    "rotation": -2.4,
+    "frameStyle": "polaroid",
+    "createdAt": "2026-12-20T14:00:00Z"
+  },
+  {
+    "id": "gh-sound-print-04",
+    "title": "SOUND \u2014 Print 04",
+    "caption": "Extruded glow type test on grain paper",
+    "storagePath": "photos/sound-print-04.webp",
+    "imageUrl": "https://raw.githubusercontent.com/tangan29/tanuj-photo-drop/main/photos/sound-print-04.webp",
+    "fileName": "sound-print-04.webp",
+    "fileSize": 62518,
+    "pinType": "binder",
+    "rotation": 2.1,
+    "frameStyle": "taped",
+    "createdAt": "2026-12-20T13:45:00Z"
+  },
+  {
+    "id": "gh-paper-crowd-scrap",
+    "title": "Paper Crowd Scrap",
+    "caption": "Archival silhouettes & handwritten margin",
+    "storagePath": "photos/paper-crowd-scrap.webp",
+    "imageUrl": "https://raw.githubusercontent.com/tangan29/tanuj-photo-drop/main/photos/paper-crowd-scrap.webp",
+    "fileName": "paper-crowd-scrap.webp",
+    "fileSize": 89072,
+    "pinType": "bulldog",
+    "rotation": -1.5,
+    "frameStyle": "archival",
+    "createdAt": "2026-12-20T13:30:00Z"
+  },
+  {
+    "id": "gh-chrome-collage-roll",
+    "title": "Chrome Collage Roll",
+    "caption": "Cameras, CDs & xeroxed cutouts",
+    "storagePath": "photos/chrome-collage-roll.webp",
+    "imageUrl": "https://raw.githubusercontent.com/tangan29/tanuj-photo-drop/main/photos/chrome-collage-roll.webp",
+    "fileName": "chrome-collage-roll.webp",
+    "fileSize": 66082,
+    "pinType": "pushpin",
+    "rotation": 3.1,
+    "frameStyle": "torn",
+    "createdAt": "2026-12-20T13:15:00Z"
+  },
+  {
+    "id": "gh-burgundy-weave-study",
+    "title": "Burgundy Weave Study",
+    "caption": "Distressed linen ink impression",
+    "storagePath": "photos/burgundy-weave-study.webp",
+    "imageUrl": "https://raw.githubusercontent.com/tangan29/tanuj-photo-drop/main/photos/burgundy-weave-study.webp",
+    "fileName": "burgundy-weave-study.webp",
+    "fileSize": 247374,
+    "pinType": "binder",
+    "rotation": -2.8,
+    "frameStyle": "polaroid",
+    "createdAt": "2026-12-20T13:00:00Z"
+  }
+]
